@@ -3,31 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="shortcut icon" href="/site/assets/logo 2.png" type="image/x-icon">
-    <title>Nexarr Games</title>
+    <title>Nexarr Quiz</title>
+
+    <link rel="stylesheet" href="./css/main.css">
+    <script src="./js/main.js" defer></script>
 </head>
 <body>
+    <div class="game-card" id="app">
+        <div style="display: flex; justify-content: space-between; align-items: baseline;">
+            <h1>⚕️ NEXARR</h1>
+            <span class="counter-badge" id="passCounter">✅ 0</span>
+        </div>
+        <div class="subhead">
+            <span id="questionIndexDisplay">Q1 / 6</span>
+            <span class="score-badge" id="scoreDisplay">0 correct</span>
+        </div>
+
+        <div class="question" id="questionText">Loading question…</div>
+
+        <div class="options-grid" id="optionsContainer">
+            <button class="option-btn" data-index="0"><span class="letter">A</span> <span class="option-text">Option A</span></button>
+            <button class="option-btn" data-index="1"><span class="letter">B</span> <span class="option-text">Option B</span></button>
+        </div>
+
+        <div class="explanation-box" id="explanationBox">
+            <p><strong>📘 Explanation</strong><br><span id="explanationText">Select an answer to see the explanation.</span></p>
+        </div>
+
+        <div class="action-bar">
+            <button class="btn btn-primary" id="nextBtn" disabled>➡️ Next question</button>
+            <button class="btn restart-btn" id="restartBtn">⟳ Restart</button>
+        </div>
+        <div class="footer-note">
+            <span id="progressMessage">Right answer → next question • tricky wrong</span>
+        </div>
+    </div>
     
-    <header>
-        <div class="logo">
-            <img src="/site/assets/logo 2.png" alt="">
-            NEXARR GAMES
-        </div>
-    </header>
-
-    <main>
-        <p>
-            Games developed out of practice, now you get to play thenm and inform us of the level of your satisfaction
-        </p>
-
-        <div class="">
-            
-        </div>
-    </main>
-
-    <footer>
-        All &copy; Rights Reserved, Masalex8 2026
-    </footer>
-
 </body>
 </html>
