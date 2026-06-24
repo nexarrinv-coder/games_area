@@ -9,25 +9,35 @@
     <script src="./js/main.js" defer></script>
 </head>
 <body>
-    <div class="game-card" id="app">
-        <div style="display: flex; justify-content: space-between; align-items: baseline;">
-            <h1>⚕️ NEXARR</h1>
-            <span class="counter-badge" id="passCounter">✅ 0</span>
+    <main class="game-card" id="app">
+        <div class="top-head">
+            <h1><span class="logo in-body"><img src="./assets/logo 2.png" alt=""></span> NEXARR</h1>
+            <span class="counter-badge" id="passCounter">Qn 0</span>
         </div>
         <div class="subhead">
             <span id="questionIndexDisplay">Q1 / 6</span>
-            <span class="score-badge" id="scoreDisplay">0 correct</span>
+            <span class="score-badge" id="scoreDisplay">0 ✅</span>
         </div>
 
         <div class="question" id="questionText">Loading question…</div>
 
         <div class="options-grid" id="optionsContainer">
-            <button class="option-btn" data-index="0"><span class="letter">A</span> <span class="option-text">Option A</span></button>
-            <button class="option-btn" data-index="1"><span class="letter">B</span> <span class="option-text">Option B</span></button>
+            <button class="option-btn" data-index="0">
+                <span class="letter">A</span> 
+                <span class="option-text">Option A</span>
+            </button>
+            <button class="option-btn" data-index="1">
+                <span class="letter">B</span> 
+                <span class="option-text">Option B</span>
+            </button>
         </div>
 
         <div class="explanation-box" id="explanationBox">
-            <p><strong>📘 Explanation</strong><br><span id="explanationText">Select an answer to see the explanation.</span></p>
+            <p>
+                <strong>📘 Explanation</strong>
+                <br>
+                <span id="explanationText">Select an answer to see the explanation.</span>
+            </p>
         </div>
 
         <div class="action-bar">
@@ -37,7 +47,7 @@
         <div class="footer-note">
             <span id="progressMessage">Right answer → next question • tricky wrong</span>
         </div>
-    </div>
+    </main>
     
 </body>
 </html>

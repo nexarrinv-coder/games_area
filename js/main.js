@@ -55,7 +55,7 @@
 //     }
 // ];
 
-const QUESTIONS = [
+let QUESTIONS = [
     {
         question: "A 68-year-old patient with COPD and oxygen saturation of 88% on room air. Which action should the nurse take FIRST?",
         options: [
@@ -262,17 +262,314 @@ const QUESTIONS = [
         ],
         correctIndex: 0,
         explanation: "Neurovascular assessment (pulses, sensation, movement, color, temperature) is the priority to detect compartment syndrome or nerve damage. While traction setup is important, neurovascular compromise is the most urgent concern. The wrong option is tricky because traction mechanics seem relevant, but patient safety is the priority."
+    },
+    {
+        question: "A patient receiving digoxin reports nausea, blurred yellow vision, and has an apical pulse of 52/min. What should the nurse do FIRST?",
+        options: [
+            "Hold the digoxin and notify the provider",
+            "Administer the digoxin with food to reduce nausea"
+        ],
+        correctIndex: 0,
+        explanation: "Nausea, visual changes, and bradycardia are classic signs of digoxin toxicity. The nurse should hold the medication and notify the provider. Giving it with food may reduce stomach upset, but it does not address possible toxicity. The wrong option is tricky because nausea alone can seem like a minor side effect."
+    },
+    {
+        question: "A patient with diabetic ketoacidosis has a potassium level of 3.0 mEq/L and an insulin infusion is prescribed. What should the nurse anticipate FIRST?",
+        options: [
+            "Start the insulin infusion immediately",
+            "Replace potassium before starting insulin"
+        ],
+        correctIndex: 1,
+        explanation: "Insulin drives potassium into the cells and can worsen hypokalemia. When potassium is low, potassium replacement is needed before insulin is started. The wrong answer is tricky because insulin is the main DKA treatment, but low potassium must be corrected first to prevent dangerous dysrhythmias."
+    },
+    {
+        question: "A patient has a potassium level of 6.8 mEq/L with peaked T waves on the ECG. Which medication should the nurse anticipate FIRST?",
+        options: [
+            "IV calcium gluconate",
+            "Sodium polystyrene sulfonate"
+        ],
+        correctIndex: 0,
+        explanation: "ECG changes with severe hyperkalemia are an emergency. IV calcium gluconate stabilizes the cardiac membrane quickly. Sodium polystyrene sulfonate lowers potassium more slowly and does not provide immediate cardiac protection. The wrong option is tricky because it treats potassium, but not fast enough for ECG changes."
+    },
+    {
+        question: "A patient newly admitted with suspected bacterial meningitis has fever, neck stiffness, and photophobia. What should the nurse do FIRST?",
+        options: [
+            "Place the patient on droplet precautions",
+            "Dim the lights and reduce environmental stimuli"
+        ],
+        correctIndex: 0,
+        explanation: "Suspected bacterial meningitis requires droplet precautions right away to reduce transmission risk. Reducing stimuli can help comfort the patient, but infection control comes first. The wrong option is tricky because photophobia makes dimming lights seem like the priority."
+    },
+    {
+        question: "A patient taking magnesium sulfate for preeclampsia has absent deep tendon reflexes and a respiratory rate of 10/min. What should the nurse do FIRST?",
+        options: [
+            "Stop the magnesium infusion and notify the provider",
+            "Increase the infusion rate to prevent seizures"
+        ],
+        correctIndex: 0,
+        explanation: "Absent reflexes and respiratory depression suggest magnesium toxicity. The nurse should stop the infusion, notify the provider, and anticipate calcium gluconate. Increasing the infusion could worsen toxicity. The wrong option is tricky because magnesium prevents seizures, but toxicity signs override that goal."
+    },
+    {
+        question: "A patient receiving morphine is difficult to arouse and has a respiratory rate of 6/min. Which action should the nurse take FIRST?",
+        options: [
+            "Administer naloxone as prescribed",
+            "Encourage the patient to cough and deep breathe"
+        ],
+        correctIndex: 0,
+        explanation: "Severe respiratory depression after opioid administration requires naloxone and immediate support of airway and breathing. Coughing and deep breathing are useful for mild sedation or atelectasis prevention, but not when respirations are dangerously low. The wrong answer is tricky because it is a common nursing intervention, but this is an opioid emergency."
+    },
+    {
+        question: "A patient with profuse watery diarrhea is positive for Clostridioides difficile. Which infection-control measure is most appropriate?",
+        options: [
+            "Use contact precautions and wash hands with soap and water",
+            "Use standard precautions and alcohol-based hand sanitizer only"
+        ],
+        correctIndex: 0,
+        explanation: "C. difficile spores require contact precautions, and soap-and-water hand hygiene is preferred because alcohol does not reliably kill spores. The wrong option is tricky because hand sanitizer is common for many organisms, but C. difficile needs stricter measures."
+    },
+    {
+        question: "A patient with facial burns has singed nasal hairs, hoarseness, and wheezing. What should the nurse prioritize?",
+        options: [
+            "Prepare for airway management and administer high-flow oxygen",
+            "Apply cool sterile dressings to the burned areas"
+        ],
+        correctIndex: 0,
+        explanation: "Facial burns with hoarseness and wheezing suggest inhalation injury and possible airway edema. Airway and oxygenation are the priority. Burn dressings are important after the airway is protected. The wrong option is tricky because treating the burn looks immediate, but airway comes first."
+    },
+    {
+        question: "A patient after thyroidectomy reports tingling around the mouth and has muscle twitching. What should the nurse suspect?",
+        options: [
+            "Hypocalcemia from parathyroid injury",
+            "Hyperthyroidism from excess thyroid hormone"
+        ],
+        correctIndex: 0,
+        explanation: "Perioral tingling and muscle twitching after thyroidectomy suggest hypocalcemia, often related to parathyroid disruption. The nurse should assess calcium and anticipate replacement. The wrong option is tricky because the surgery involves the thyroid, but the symptoms point to low calcium."
+    },
+    {
+        question: "A patient with chest pain has nitroglycerin prescribed. Before giving the first dose, what should the nurse assess?",
+        options: [
+            "Blood pressure",
+            "Bowel sounds"
+        ],
+        correctIndex: 0,
+        explanation: "Nitroglycerin can cause hypotension, so blood pressure must be assessed before administration. Bowel sounds are not relevant to safe nitroglycerin use. The wrong option is obviously less urgent, but the key testing point is medication safety before giving a vasodilator."
+    },
+    {
+        question: "A patient with syndrome of inappropriate antidiuretic hormone has confusion and a sodium level of 118 mEq/L. What is the priority nursing action?",
+        options: [
+            "Initiate seizure precautions and notify the provider",
+            "Encourage oral fluids to improve hydration"
+        ],
+        correctIndex: 0,
+        explanation: "Severe hyponatremia can cause confusion, seizures, and neurologic injury. Seizure precautions and prompt provider notification are priorities. Encouraging fluids worsens dilutional hyponatremia in SIADH. The wrong option is tricky because confusion can look like dehydration, but the sodium value points the other way."
+    },
+    {
+        question: "A patient with sickle cell crisis reports severe pain rated 9/10. Which intervention should the nurse prioritize?",
+        options: [
+            "Administer prescribed opioid analgesia and encourage hydration",
+            "Apply cold packs to reduce swelling"
+        ],
+        correctIndex: 0,
+        explanation: "Vaso-occlusive crisis requires rapid pain control and hydration to support perfusion. Cold can cause vasoconstriction and may worsen sickling. The wrong option is tricky because cold therapy is common for some injuries, but it is inappropriate in sickle cell crisis."
+    },
+    {
+        question: "A patient with a head injury has clear fluid draining from the nose. What should the nurse do FIRST?",
+        options: [
+            "Test the drainage for glucose and notify the provider",
+            "Pack the nostril tightly with gauze"
+        ],
+        correctIndex: 0,
+        explanation: "Clear nasal drainage after head injury may be cerebrospinal fluid. The nurse should test the drainage if available and notify the provider. Packing the nose can increase pressure and infection risk. The wrong option is tricky because it seems like basic bleeding control, but suspected CSF leakage should not be plugged."
+    },
+    {
+        question: "A patient with increased intracranial pressure is vomiting and has a decreased level of consciousness. Which position is most appropriate?",
+        options: [
+            "Head of bed elevated about 30 degrees with neck midline",
+            "Flat supine with the head turned to the side"
+        ],
+        correctIndex: 0,
+        explanation: "Elevating the head and keeping the neck midline promotes venous drainage and helps reduce intracranial pressure. Lying flat can worsen pressure, and turning the neck can obstruct venous return. The wrong answer is tricky because it seems protective for vomiting, but ICP management is the priority."
+    },
+    {
+        question: "A patient with suspected appendicitis reports sudden relief of severe abdominal pain followed by rigid abdomen. What should the nurse suspect?",
+        options: [
+            "Ruptured appendix with peritonitis",
+            "Normal improvement before discharge"
+        ],
+        correctIndex: 0,
+        explanation: "Sudden pain relief followed by abdominal rigidity suggests rupture and peritonitis. This is an emergency requiring prompt provider notification. The wrong answer is tricky because the pain improves at first, but the rigid abdomen signals serious deterioration."
+    },
+    {
+        question: "A patient with acute pancreatitis has severe epigastric pain and vomiting. Which order should the nurse question?",
+        options: [
+            "Keep the patient NPO and give IV fluids",
+            "Provide a high-fat meal to stimulate digestion"
+        ],
+        correctIndex: 1,
+        explanation: "Acute pancreatitis requires bowel rest, IV fluids, and pain management. A high-fat meal stimulates pancreatic enzyme secretion and worsens symptoms. The wrong order is the one to question because it directly conflicts with pancreatic rest."
+    },
+    {
+        question: "A patient with cirrhosis becomes confused and has asterixis. Which medication should the nurse anticipate?",
+        options: [
+            "Lactulose",
+            "Loperamide"
+        ],
+        correctIndex: 0,
+        explanation: "Confusion and asterixis suggest hepatic encephalopathy from elevated ammonia. Lactulose helps lower ammonia through the stool. Loperamide can worsen ammonia retention by slowing bowel elimination. The wrong option is tricky because diarrhea control sounds helpful, but bowel clearance is therapeutic here."
+    },
+    {
+        question: "A patient with suspected myocardial infarction reports chest pain unrelieved by rest. What should the nurse do FIRST?",
+        options: [
+            "Obtain a 12-lead ECG",
+            "Schedule a stress test"
+        ],
+        correctIndex: 0,
+        explanation: "A 12-lead ECG is an immediate priority in suspected MI to identify ischemia or ST elevation. A stress test is not appropriate during active chest pain. The wrong option is tricky because stress testing evaluates coronary disease, but not during an acute event."
+    },
+    {
+        question: "A patient with atrial fibrillation suddenly develops slurred speech and right-sided weakness. What should the nurse do FIRST?",
+        options: [
+            "Activate the stroke response and note the time symptoms began",
+            "Give the next scheduled anticoagulant dose"
+        ],
+        correctIndex: 0,
+        explanation: "New neurologic deficits require immediate stroke response and exact symptom-onset timing to determine treatment eligibility. Giving anticoagulants without evaluation may be unsafe. The wrong option is tricky because atrial fibrillation raises clot risk, but acute stroke protocols come first."
+    },
+    {
+        question: "A patient taking warfarin has bleeding gums and an INR of 6.2. What should the nurse anticipate?",
+        options: [
+            "Hold warfarin and notify the provider",
+            "Give the scheduled warfarin dose with food"
+        ],
+        correctIndex: 0,
+        explanation: "An INR of 6.2 with bleeding indicates excessive anticoagulation. Warfarin should be held and the provider notified; reversal may be needed depending on severity. Food does not make the dose safe. The wrong option is tricky because minor bleeding can seem manageable, but the INR is dangerously high."
+    },
+    {
+        question: "A patient with a platelet count of 18,000/mm3 needs assistance with hygiene. Which action is most appropriate?",
+        options: [
+            "Use an electric razor and soft toothbrush",
+            "Floss vigorously to prevent gum disease"
+        ],
+        correctIndex: 0,
+        explanation: "Severe thrombocytopenia requires bleeding precautions such as electric razors and soft toothbrushes. Vigorous flossing can cause bleeding. The wrong option is tricky because oral care matters, but it must be gentle when platelets are very low."
+    },
+    {
+        question: "A patient with neutropenia has a temperature of 100.8 F (38.2 C). What should the nurse do FIRST?",
+        options: [
+            "Notify the provider immediately and anticipate cultures",
+            "Give acetaminophen and recheck in 4 hours"
+        ],
+        correctIndex: 0,
+        explanation: "Fever in neutropenia is an emergency because infection can progress rapidly. The provider should be notified and cultures and antibiotics are often needed quickly. The wrong option is tricky because acetaminophen lowers fever, but it can delay treatment of sepsis."
+    },
+    {
+        question: "A patient receiving chemotherapy has painful mouth ulcers. Which instruction is most appropriate?",
+        options: [
+            "Use a soft toothbrush and rinse with saline solution",
+            "Use an alcohol-based mouthwash after meals"
+        ],
+        correctIndex: 0,
+        explanation: "Stomatitis is managed with gentle oral care, soft toothbrushes, and non-irritating rinses such as saline. Alcohol-based mouthwash can worsen irritation and pain. The wrong option is tricky because mouthwash sounds clean, but alcohol is harsh on damaged mucosa."
+    },
+    {
+        question: "A patient with glaucoma reports sudden eye pain, halos around lights, and nausea. What should the nurse do FIRST?",
+        options: [
+            "Notify the provider immediately",
+            "Apply an eye patch and reassess later"
+        ],
+        correctIndex: 0,
+        explanation: "Sudden eye pain, halos, and nausea can indicate acute angle-closure glaucoma, an emergency that can threaten vision. Provider notification is urgent. An eye patch does not reduce intraocular pressure. The wrong option is tricky because covering the eye feels protective, but it delays treatment."
+    },
+    {
+        question: "A patient with a newly applied cast reports increasing pain unrelieved by medication and numbness in the fingers. What should the nurse do FIRST?",
+        options: [
+            "Assess neurovascular status and notify the provider",
+            "Elevate the limb above the heart and wait 1 hour"
+        ],
+        correctIndex: 0,
+        explanation: "Increasing pain and numbness after casting may indicate neurovascular compromise or compartment syndrome. Immediate assessment and provider notification are needed. Elevation can help swelling, but delaying care risks permanent damage. The wrong option is tricky because elevation is common cast care, but these are danger signs."
+    },
+    {
+        question: "A patient with a spinal cord injury at T4 has pounding headache, sweating above the injury, and blood pressure of 210/110. What should the nurse do FIRST?",
+        options: [
+            "Sit the patient upright and check for bladder distention",
+            "Place the patient flat and increase IV fluids"
+        ],
+        correctIndex: 0,
+        explanation: "These findings indicate autonomic dysreflexia. The first steps are to sit the patient upright to lower blood pressure and remove the trigger, commonly bladder distention. Lying flat can worsen hypertension. The wrong option is tricky because flat positioning is used for some shock states, but this is a hypertensive emergency."
+    },
+    {
+        question: "A patient with a history of adrenal insufficiency has severe weakness, hypotension, and vomiting. What should the nurse anticipate?",
+        options: [
+            "Administer IV hydrocortisone and fluids",
+            "Restrict fluids and give insulin"
+        ],
+        correctIndex: 0,
+        explanation: "Adrenal crisis causes hypotension, vomiting, weakness, and possible shock. Treatment includes IV corticosteroids and fluid replacement. Fluid restriction and insulin do not address cortisol deficiency. The wrong option is tricky because endocrine problems can involve glucose, but adrenal crisis needs steroids urgently."
+    },
+    {
+        question: "A patient with myasthenia gravis develops difficulty swallowing and shallow respirations. What should the nurse prioritize?",
+        options: [
+            "Assess respiratory status and prepare for ventilatory support",
+            "Offer oral fluids to evaluate swallowing"
+        ],
+        correctIndex: 0,
+        explanation: "Bulbar weakness and shallow respirations can signal myasthenic crisis. Airway and breathing assessment with preparation for ventilatory support is the priority. Offering oral fluids increases aspiration risk. The wrong answer is tricky because swallowing assessment matters, but not by giving fluids during respiratory compromise."
+    },
+    {
+        question: "A patient with Guillain-Barre syndrome reports tingling that is progressing upward and has a weak cough. What assessment is most important?",
+        options: [
+            "Respiratory effort and vital capacity",
+            "Bowel sounds and appetite"
+        ],
+        correctIndex: 0,
+        explanation: "Guillain-Barre can cause ascending paralysis and respiratory failure. Respiratory effort and vital capacity are priority assessments. Bowel function may be affected, but breathing risk is more urgent. The wrong option is tricky because autonomic symptoms can occur, but airway comes first."
+    },
+    {
+        question: "A patient who is 32 weeks pregnant reports painless bright red vaginal bleeding. What should the nurse do?",
+        options: [
+            "Avoid vaginal examination and notify the provider",
+            "Perform a vaginal exam to check cervical dilation"
+        ],
+        correctIndex: 0,
+        explanation: "Painless bright red bleeding in late pregnancy suggests placenta previa. Vaginal examination can trigger severe hemorrhage and should be avoided until placenta location is known. The wrong option is tricky because checking dilation is common in pregnancy, but it is dangerous with suspected previa."
+    },
+    {
+        question: "A postpartum patient has a boggy uterus and heavy lochia. What should the nurse do FIRST?",
+        options: [
+            "Massage the fundus until firm",
+            "Document the finding and reassess in 30 minutes"
+        ],
+        correctIndex: 0,
+        explanation: "A boggy uterus with heavy lochia indicates uterine atony and risk of postpartum hemorrhage. Fundal massage is the first action to stimulate contraction. Waiting delays treatment. The wrong option is tricky because documentation is required, but active bleeding needs immediate intervention."
+    },
+    {
+        question: "A newborn has nasal flaring, grunting, and intercostal retractions. What should the nurse do FIRST?",
+        options: [
+            "Notify the provider and support oxygenation",
+            "Begin oral feeding to improve energy"
+        ],
+        correctIndex: 0,
+        explanation: "Nasal flaring, grunting, and retractions indicate respiratory distress. Oxygenation and provider notification are priorities. Oral feeding can worsen distress and increase aspiration risk. The wrong option is tricky because newborns need calories, but breathing comes first."
+    },
+    {
+        question: "A child with epiglottitis is drooling, sitting upright, and appears anxious. What should the nurse do?",
+        options: [
+            "Keep the child calm and prepare for emergency airway support",
+            "Inspect the throat with a tongue blade"
+        ],
+        correctIndex: 0,
+        explanation: "Epiglottitis can cause sudden airway obstruction. The child should remain calm while emergency airway support is prepared. Inspecting the throat may trigger laryngospasm. The wrong option is tricky because visual assessment seems useful, but airway irritation can be dangerous."
     }
-];
+]
 
-// ----- state -----
-let currentIndex = 0;               // 0-based index of current question
-let passCount = 0;                 // number of correct answers (passes)
-let answerSelected = false;        // has user selected an option for current Q?
-let selectedOptionIndex = -1;      // which option was selected (0 or 1)
-let isCorrect = false;             // was the selected answer correct?
-let gameFinished = false;          // all questions answered (correctly or not)
-let allowNext = false;             // internal flag
+let currentIndex = 0              // 0-based index of current question
+let passCount = 0
+let failCount = 0                 // number of correct answers (passes)
+let answerSelected = false       // has user selected an option for current Q?
+let selectedOptionIndex = -1     // which option was selected (0 or 1)
+let isCorrect = false        // was the selected answer correct?
+let gameFinished = false         // all questions answered (correctly or not)
+let allowNext = false           // internal flag
 
 // DOM refs
 const questionEl = document.getElementById('questionText');
@@ -284,15 +581,26 @@ const explanationBox = document.getElementById('explanationBox');
 const nextBtn = document.getElementById('nextBtn');
 const restartBtn = document.getElementById('restartBtn');
 const questionIndexDisplay = document.getElementById('questionIndexDisplay');
-const scoreDisplay = document.getElementById('scoreDisplay');
+const failDisplay = document.getElementById('scoreDisplay');
 const passCounter = document.getElementById('passCounter');
 const progressMsg = document.getElementById('progressMessage');
+
+// manipulations
+let newQnsArr = randomiseArr(QUESTIONS)
+QUESTIONS = newQnsArr.map(each => QUESTIONS[each])
 
 // ----- helper functions -----
 function updateCounterUI() {
     passCounter.textContent = `✅ ${passCount}`;
-    scoreDisplay.textContent = `${passCount} correct`;
+    failDisplay.textContent = `❌ ${failCount}`;
 }
+
+function randomiseArr(arr){
+    const range = [...Array(arr.length).keys()]
+    const randomised = range.sort(() => Math.random() - 0.5)
+    return randomised
+}
+
 
 // load question at given index
 function loadQuestion(index) {
@@ -313,11 +621,9 @@ function loadQuestion(index) {
     optionTexts[0].textContent = q.options[0];
     optionTexts[1].textContent = q.options[1];
 
-    // reset button states
     optionBtns.forEach((btn, idx) => {
         btn.disabled = false;
         btn.classList.remove('correct', 'wrong', 'reveal-correct');
-        // reset letter background if needed
     });
 
     // reset explanation
@@ -336,13 +642,14 @@ function loadQuestion(index) {
 }
 
 // called when user clicks an option
-function handleOptionClick(e) {
-    const btn = e.currentTarget;
-    const idx = parseInt(btn.dataset.index, 10);
+    function handleOptionClick(e) {
+        const btn = e.currentTarget;
+        const idx = parseInt(btn.dataset.index, 10);
     if (answerSelected || gameFinished) return; // already answered or game over
 
     const q = QUESTIONS[currentIndex];
     const isCorrectAnswer = (idx === q.correctIndex);
+    const isWrongAnswer = (idx !== q.correctIndex);
     // store state
     answerSelected = true;
     selectedOptionIndex = idx;
@@ -371,6 +678,10 @@ function handleOptionClick(e) {
     if (isCorrectAnswer) {
         passCount++;
         updateCounterUI();
+    }else{
+        failCount ++
+        updateCounterUI();
+
     }
 
     // enable next button
